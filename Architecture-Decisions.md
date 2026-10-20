@@ -15,25 +15,9 @@ ADR status describes **doctrine maturity**, not runtime implementation completen
 
 An Accepted ADR does **not** mean every mapped product implements it. That would be a convenient fiction, but still a fiction.
 
-## Current state
+## Current doctrine status
 
-- **ADR-001 through ADR-020:** Accepted
-- **ADR-021:** Proposed, portable memory-governance evidence boundary
-- **ADR-022:** Accepted, memory isolation domains and controlled boundary crossing
-- **ADR-023:** Proposed, correction as supersession rather than deletion
-- **ADR-024:** Accepted, pre-write coordination for shared-memory mutation
-- **ADR-025:** Proposed, explicit authority for durable decision overwrite
-- **ADR-026:** Proposed, origin is provenance rather than evidentiary authority
-- **ADR-027:** Proposed, governed re-admission for rejected values
-- **ADR-028:** Accepted, language-neutral core with optional implementation/interoperability profiles
-- **ADR-029:** Proposed, Governance Context Projection as derived context rather than authority
-- **ADR-030:** Accepted, versioned compatibility/currentness for temporal-policy projections
-- **ADR-031:** Accepted, deterministic temporal commitments with separate evidence and authority layers
-- **ADR-032:** Accepted, governed mutable memory structure with deterministic or explicit-human canonical structural authority
-- **ADR-033:** Accepted, independent capability maturity and deterministic component/capability composition
-- **ADR-034:** Accepted, procedural/skill memory as retained state rather than standing execution authority
-
-Each Proposed ADR has its own acceptance evidence. A green implementation slice does not silently accept a doctrine decision whose ADR demands broader evidence.
+Do not copy a volatile ADR status list into the Wiki. The single [ADR status index](https://github.com/MythologIQ-Labs-LLC/agent-memory/blob/main/docs/adr/README.md) names the exact Proposed, Accepted, Superseded and historical decisions. Historical explanations below describe the decisions at their original adoption boundaries; a green implementation slice never silently changes an ADR's status.
 
 ## Important decision families
 
@@ -94,7 +78,7 @@ probabilistic / learned structural discovery
 
 Memory shape may adapt. A probabilistic system may discover and recommend a better shape, but it cannot be the authority that commits canonical structural semantics. Bounded rebuild-only and additive changes may be autonomous under versioned deterministic policy. Semantic migrations, destructive changes, scope/isolation widening, and authority-bearing structure require explicit authority unless a future Accepted ADR defines an exact narrower delegation.
 
-Current PAMA 1.2 remains conservatively review-first for `domain_schema_mutation` until narrower implementation evidence is earned.
+The documented PAMA 1.2 decision-table profile remains review-first for `domain_schema_mutation` at this evidence boundary. The actual governing rule is owned by [PAMA doctrine](https://github.com/MythologIQ-Labs-LLC/agent-memory/blob/main/docs/pama/README.md) and the [decision table](https://github.com/MythologIQ-Labs-LLC/agent-memory/blob/main/docs/33-pama-decision-table.md), not by this Wiki's historical version label.
 
 See **[Governed Uncertainty](Governed-Uncertainty)** and **[Mutable Memory Fabric](Mutable-Memory-Fabric)**.
 
